@@ -29,6 +29,8 @@ class CustomCard extends StatelessWidget {
                     : "assets/images/person.svg",
                 width: 37,
                 height: 37,
+                // ignore: deprecated_member_use
+                color: Colors.white,
               ),
             ),
             title: Text(
