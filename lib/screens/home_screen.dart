@@ -34,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen>
                   value: 'New Broadcast',
                   child: Text('New Broadcast'),
                 ),
-                PopupMenuItem(value: 'EPSE Web', child: Text('EPSE Web')),
+                PopupMenuItem(value: 'EPSE Web Portal', child: Text('EPSE Web Portal')),
                 PopupMenuItem(
                   value: 'Starred Message',
                   child: Text('Starred Message'),

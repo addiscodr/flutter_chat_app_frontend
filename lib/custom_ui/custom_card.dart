@@ -22,13 +22,14 @@ class CustomCard extends StatelessWidget {
         children: [
           ListTile(
             leading: CircleAvatar(
+              backgroundColor: const Color(0xFF128C7E),
               radius: 30,
               child: SvgPicture.asset(
                 chatModel!.isGroup
                     ? "assets/images/group.svg"
                     : "assets/images/person.svg",
                 width: 37,
-                height: 37,
+                height: 37,                 
                 // ignore: deprecated_member_use
                 color: Colors.white,
               ),
