@@ -103,7 +103,7 @@ class _IndividualScreenState extends State<IndividualScreen> {
           ),
         ],
       ),
-      body: Container(
+      body: SizedBox(
         height: MediaQuery.sizeOf(context).height,
         width: MediaQuery.sizeOf(context).width,
         child: Stack(
@@ -213,7 +213,7 @@ class _IndividualScreenState extends State<IndividualScreen> {
   }
 
   Widget bottomSheet() {
-    return Container(
+    return SizedBox(
       height: 278,
       width: MediaQuery.sizeOf(context).width,
       child: Card(

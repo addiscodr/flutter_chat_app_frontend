@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_chat_app_frontend/custom_ui/custom_card.dart';
 import 'package:flutter_chat_app_frontend/models/chat_model.dart';
+import 'package:flutter_chat_app_frontend/screens/select_contact_screen.dart';
 
 class ChatPage extends StatefulWidget {
   const ChatPage({super.key});
@@ -25,20 +26,24 @@ class _ChatPageState extends State<ChatPage> {
       isGroup: false,
       time: "04:03",
     ),
-     ChatModel(
+    ChatModel(
       name: "Dev Server Chat",
       icon: "group.svg",
       currentMessage: "Hi everyone on this group!",
       isGroup: true,
       time: "06:10",
     ),
-     
   ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       floatingActionButton: FloatingActionButton(
-        onPressed: () {},
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => SelectContactScreen()),
+          );
+        },
         shape: CircleBorder(),
         backgroundColor: const Color(0xFF128C7E),
         foregroundColor: Colors.white,
@@ -46,7 +51,8 @@ class _ChatPageState extends State<ChatPage> {
       ),
       body: ListView.builder(
         itemCount: chats.length,
-        itemBuilder: (context, index) => CustomCard(chatModel: chats[index],))
+        itemBuilder: (context, index) => CustomCard(chatModel: chats[index]),
+      ),
     );
   }
 }
