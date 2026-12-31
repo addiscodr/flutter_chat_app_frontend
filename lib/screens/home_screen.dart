@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_chat_app_frontend/pages/camera_page.dart';
 import 'package:flutter_chat_app_frontend/pages/chat_page.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -59,7 +60,7 @@ class _HomeScreenState extends State<HomeScreen>
       body: TabBarView(
         controller: _tabController,
         children: [
-          Text('Camera'),
+          CameraPage(),
           ChatPage(),
           Text('Status'),
           Text('Calls'),
